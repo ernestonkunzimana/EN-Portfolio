@@ -1,0 +1,96 @@
+{
+  "identity": {
+    "name": "Ernest Nkunzimana",
+    "title": "Systems, Edge AI & Infrastructure Security Architect",
+    "company": "Founder, Zentra Ltd",
+    "location": "Kigali, Rwanda (Remote & Global)",
+    "email": "nkernest66@gmail.com",
+    "phone": "+250 788 906 846",
+    "github": "https://github.com",
+    "gitlab": "https://gitlab.com",
+    "linkedin": "https://linkedin.com",
+    "manifesto": "In the space where zero meets one, we discover that technology is not an end, but a lens. The systems we anchor today determine the depth of the digital realities our society will inhabit tomorrow.",
+    "story": "Self-made engineer and researcher who built every credential, system, and milestone through relentless grit and field execution. Driven to engineer sovereign, self-healing infrastructure and diagnostic intelligence that outlives its creator and leaves measurable human footprints.",
+    "northStar": "Industrial PhD in Physical AI & Cyber-Physical Security, scaling Zentra Ltd into an enduring African deep-tech institution."
+  },
+  "metrics": [
+    { "value": "+45%", "label": "Clinical Network Reliability", "detail": "King Faisal Hospital Rwanda log and access audit" },
+    { "value": "-25%", "label": "Critical System Downtime", "detail": "Endpoint hardening and workflow redesign" },
+    { "value": "50+", "label": "Field Devices Deployed", "detail": "Wireless POS and telemetry nodes across mobile networks" },
+    { "value": "5+ Yrs", "label": "Production Engineering", "detail": "SACCO banking security, 5G KPIs, and Edge AI" }
+  ],
+  "products": [
+    {
+      "id": "ice-core",
+      "name": "ICE-Core",
+      "domain": "Edge AI & Cyber-Physical",
+      "version": "v1.0.0",
+      "license": "Apache-2.0",
+      "tagline": "Autonomous Edge AI & Predictive Survival Engine for Utilities",
+      "problem": "Power and water utilities suffer catastrophic failures when cloud connectivity drops.",
+      "architecture": "Closed-loop sensor agent running local voltage/current anomaly detection and remaining-useful-life survival models with zero cloud dependency.",
+      "stack": ["Rust", "Python", "ONNX", "MQTT", "SQLite"],
+      "securityGates": ["Gitleaks", "Semgrep", "Trivy", "Cargo Audit"],
+      "github": "https://github.com",
+      "gitlab": "https://gitlab.com"
+    },
+    {
+      "id": "kernwisp",
+      "name": "Kernwisp",
+      "domain": "Zero-Trust Security",
+      "version": "v1.2.0",
+      "license": "Apache-2.0",
+      "tagline": "Fail-Closed Continuous Authentication & Containment Gateway",
+      "problem": "Autonomous agents and distributed networks fail open when policy boundaries are static.",
+      "architecture": "High-concurrency decision engine enforcing continuous verification and structural runtime sandboxing under 2ms latency.",
+      "stack": ["Go", "Python SDK", "Docker", "OPA"],
+      "securityGates": ["Gitleaks", "CodeQL", "Trivy", "GolangCI-Lint"],
+      "github": "https://github.com",
+      "gitlab": "https://gitlab.com"
+    },
+    {
+      "id": "sentinel-audit",
+      "name": "Sentinel-Audit",
+      "domain": "Infrastructure Assurance",
+      "version": "v2.0.1",
+      "license": "MIT",
+      "tagline": "Offline-First Infrastructure Forensics & Compliance CLI",
+      "problem": "Hospitals and SACCOs lack deterministic log auditing and compliance reporting on low-resource hardware.",
+      "architecture": "Local analytical engine ingesting syslog, firewall, and endpoint telemetry into DuckDB to generate auditable compliance reports.",
+      "stack": ["Python", "DuckDB", "Linux", "PDF/Markdown"],
+      "securityGates": ["Gitleaks", "Ruff", "Mypy Strict", "Semgrep"],
+      "github": "https://github.com",
+      "gitlab": "https://gitlab.com"
+    }
+  ],
+  "timeline": [
+    {
+      "period": "2024 – Present",
+      "role": "MSc Research Engineer (WISeNet)",
+      "org": "University of Rwanda (ACEIoT)",
+      "where": "Kigali, Rwanda",
+      "impact": "Architected Infrastructure Cognitive Engine (ICE) and validated physical AI optimization with AIMS Rwanda and TU Ilmenau."
+    },
+    {
+      "period": "2025 – Present",
+      "role": "Technical Consultant",
+      "org": "HAGAM Technology & Hakimmu New Services",
+      "where": "Kigali & Districts, Rwanda",
+      "impact": "Designed secure multi-tier networks, vulnerability assessments, and financial compliance audits for SACCOs."
+    },
+    {
+      "period": "2023 – 2024",
+      "role": "Technical Implementation Specialist (HIS)",
+      "org": "King Faisal Hospital Rwanda",
+      "where": "Kigali, Rwanda",
+      "impact": "Improved critical hospital network reliability by 45%, cut downtime by 25%, and trained 60+ clinical staff."
+    },
+    {
+      "period": "2020 – 2023",
+      "role": "IT Support & Field Engineer",
+      "org": "AC Group Ltd",
+      "where": "Kigali, Rwanda",
+      "impact": "Deployed and field-tested 50+ wireless POS and fare collection devices, reducing field downtime by 30%."
+    }
+  ]
+}
